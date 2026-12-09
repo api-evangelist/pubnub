@@ -72,10 +72,13 @@ PubNub is a realtime communication platform supporting pub/sub, presence, chat, 
 
 Everything profiled for PubNub is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/pubnub/](https://apis.io/providers/pubnub/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (5)
 
 - [PubNub REST API](https://apis.io/apis/pubnub/rest-api/) — Single REST surface for publish, subscribe (long-poll), presence, history, signal, and App Context. Pub/Sub key authentication. SDKs available for 50+…
 - [PubNub Functions](https://apis.io/apis/pubnub/functions-api/) — Edge serverless functions executed on PubNub's network in response to messages, presence events, or HTTP triggers.
+- [PubNub Admin API](https://apis.io/apis/pubnub/admin-api/) — PubNub Admin API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-08); not the provider's own document.
+- [PubNub analytics API](https://apis.io/apis/pubnub/analytics-api/) — PubNub analytics API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-08); not the provider's own document.
+- [PubNub core API](https://apis.io/apis/pubnub/core-api/) — PubNub core API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-08); not the provider's own document.
 
 ### Published properties
 
@@ -131,35 +134,53 @@ Agent skills built on the API.
 - [pubnub-security](https://apis.io/agent-skills/pubnub/pubnub-security/)
 - [pubnub-telemedicine](https://apis.io/agent-skills/pubnub/pubnub-telemedicine/)
 
-#### Governance rules (1)
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [GetV2DatasyncSubkeysSubkeyEntityClassesEntityclassVersionsEn](https://apis.io/schemas/pubnub/pubnub-get-v2-datasync-subkeys-subkey-entity-classes-entityclass-versions-en/)
+- [GetV2DatasyncSubkeysSubkeyRelationshipClassesRelationshipcla](https://apis.io/schemas/pubnub/pubnub-get-v2-datasync-subkeys-subkey-relationship-classes-relationshipcla/)
+- [GetV2KeysetsResponse](https://apis.io/schemas/pubnub/pubnub-get-v2-keysets-response/)
+- [PostV2KeysetsRequest](https://apis.io/schemas/pubnub/pubnub-post-v2-keysets-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Pubnub Context](https://apis.io/jsonld/pubnub/pubnub-context/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [PubNub — asyncapi rules](https://apis.io/rules/pubnub/pubnub-asyncapi-spectral-rules/)
+- [PubNub API Rules](https://apis.io/rules/pubnub/pubnub-rules/)
 
-#### Security (1)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Pubnub Domain Security](https://apis.io/security/pubnub/pubnub-domain-security/)
+- [PubNub Authentication](https://apis.io/security/pubnub/pubnub-authentication/)
+- [PubNub Domain Security](https://apis.io/security/pubnub/pubnub-domain-security/)
+- [PubNub Trust Center](https://apis.io/security/pubnub/pubnub-trust-center/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Pubnub Plans Pricing](https://apis.io/plans/pubnub/pubnub-plans-pricing/)
+- [PubNub Plans Pricing](https://apis.io/plans/pubnub/pubnub-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Pubnub Rate Limits](https://apis.io/rate-limits/pubnub/pubnub-rate-limits/)
+- [PubNub Rate Limits](https://apis.io/rate-limits/pubnub/pubnub-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Pubnub Finops](https://apis.io/finops/pubnub/pubnub-finops/)
+- [PubNub Finops](https://apis.io/finops/pubnub/pubnub-finops/)
 
 ## Where to find this API
 
@@ -167,24 +188,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.pubnub.com/)
 - [Documentation](https://www.pubnub.com/docs)
+- [Getting started](https://www.pubnub.com/docs/getting-started/quickstart)
+- [API reference](https://www.pubnub.com/docs/sdks/java/api-reference/misc)
 - [Pricing](https://www.pubnub.com/pricing/)
+- [Support](https://support.pubnub.com/hc/en-us)
+- [Changelog](https://www.pubnub.com/docs/sdks/java/changelog)
 - [Blog](https://www.pubnub.com/blog)
+- [Compliance](https://www.pubnub.com/trust/)
+- [Terms of service](https://www.pubnub.com/terms-and-conditions/)
+- [Privacy policy](https://www.pubnub.com/privacy-policy/)
 - [Status](https://status.pubnub.com/)
 
 ## API Evangelist rating
 
-**Kin Score 31.1** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 29.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 68.3 |
+| Discoverability | 75.0 |
 | Contract quality | 40.6 |
 | Contract governance | 13.6 |
-| Operational transparency | 28.9 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 27.9 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
-**Agent readiness 45.2** — agent-ready (gated down from agent-native)
+**Agent readiness 45.4** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -197,7 +225,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -209,8 +237,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | served (partial credit) |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/pubnub/](https://apis.io/providers/pubnub/).
 
