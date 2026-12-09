@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-PubNub is a realtime communication platform supporting pub/sub, presence, chat, App Context (object metadata), Functions (server-less compute on the edge), Push Notifications, and IoT messaging across 1B+ devices. The PubNub REST API runs at ps.pndsn.com; SDKs handle the underlying long-poll / WebSocket protocol. Authentication uses a publish/subscribe key pair per keyset.
+PubNub provides a real‑time data streaming and messaging platform that enables developers to build interactive, low‑latency experiences such as chat, presence, IoT telemetry, live dashboards, and push notifications. Its globally distributed network delivers messages over WebSockets, long‑polling, and server‑side functions, supporting over a billion devices. The service offers SDKs for dozens of languages, a REST API at ps.pndsn.com, and edge‑compute Functions that can transform or route data in response to events. PubNub’s security model uses publish/subscribe key pairs and optional access‑control lists, allowing fine‑grained permissions for each application and channel.
 
 **Areas:** Real-Time · WebSocket · Pub/Sub · IoT · Messaging · Chat · Presence · Functions
 
